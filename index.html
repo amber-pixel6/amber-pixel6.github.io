@@ -1,0 +1,1189 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>贝贝33影院_贝贝33影院电视剧免费在线看_贝贝33影院高清原创视频平台</title>
+<meta name="description" content="贝贝33影院官方网站，专注电视剧免费在线看与原创高清视频内容，平台汇聚企业与创作者，打造值得信赖的内容生态，提供精品剧集、深度解析与社区互动。">
+<meta name="keywords" content="贝贝33影院,电视剧免费在线看,在线影院,高清视频,原创内容,视频平台">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23111827'/%3E%3Cpath d='M24 18v28l22-14z' fill='%23f97316'/%3E%3C/svg%3E">
+<style>
+:root{
+  --ink:#0f172a;
+  --ink-soft:#334155;
+  --muted:#64748b;
+  --line:#e2e8f0;
+  --bg:#0b1120;
+  --bg-2:#111c33;
+  --paper:#f8fafc;
+  --card:#ffffff;
+  --accent:#f97316;
+  --accent-deep:#ea580c;
+  --accent-soft:#fff1e6;
+  --cyan:#22d3ee;
+  --lime:#a3e635;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(15,23,42,.10);
+  --shadow-lg:0 24px 60px rgba(15,23,42,.18);
+  --head-h:112px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:var(--head-h)}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.7;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none}
+.wrap{width:min(1180px,92%);margin:0 auto}
+.grid{display:grid;gap:24px}
+h2{font-size:clamp(22px,2.4vw,30px);letter-spacing:-.4px;line-height:1.3}
+h3{font-size:clamp(17px,1.5vw,20px);line-height:1.4}
+p{color:var(--ink-soft)}
+.tag{display:inline-block;font-size:12px;padding:3px 10px;border-radius:999px;background:var(--accent-soft);color:var(--accent-deep);font-weight:600;letter-spacing:.2px}
+.tag.dark{background:rgba(34,211,238,.12);color:#0e7490}
+.tag.lime{background:rgba(163,230,53,.18);color:#3f6212}
+.eyebrow{font-size:12.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--accent-deep);font-weight:700}
+.sec-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:14px;margin-bottom:26px}
+.sec-head p{max-width:600px;font-size:14.5px;color:var(--muted)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:11px 20px;border-radius:999px;font-weight:700;font-size:14px;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;white-space:nowrap}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 10px 24px rgba(249,115,22,.32)}
+.btn-primary:hover{background:var(--accent-deep);transform:translateY(-2px)}
+.btn-ghost{border:1px solid rgba(255,255,255,.28);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.1)}
+.btn-line{border:1px solid var(--line);color:var(--ink);background:#fff}
+.btn-line:hover{border-color:var(--accent);color:var(--accent-deep)}
+
+/* ---------- 公告条 + 页头 吸顶 ---------- */
+.sticky-shell{position:sticky;top:0;z-index:60}
+.notice{
+  background:linear-gradient(90deg,#0f172a,#1e293b 55%,#0f172a);
+  color:#e2e8f0;font-size:13px;padding:8px 0;
+  border-bottom:1px solid rgba(255,255,255,.08);
+}
+.notice .wrap{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.notice .dot{width:7px;height:7px;border-radius:50%;background:var(--lime);box-shadow:0 0 0 3px rgba(163,230,53,.18);flex:none}
+.notice strong{color:#fff}
+.notice .notice-links{margin-left:auto;display:flex;gap:16px;flex-wrap:wrap}
+.notice .notice-links a{color:var(--cyan);font-weight:600;font-size:12.5px}
+.notice .notice-links a:hover{text-decoration:underline}
+
+.site-header{background:rgba(11,17,32,.96);backdrop-filter:blur(12px);border-bottom:1px solid rgba(255,255,255,.08)}
+.hd{display:flex;align-items:center;gap:26px;padding:14px 0}
+.brand{display:flex;align-items:center;gap:11px;color:#fff;flex:none}
+.brand .mark{width:40px;height:40px;border-radius:12px;background:linear-gradient(135deg,#f97316,#22d3ee);display:grid;place-items:center;font-weight:900;color:#0b1120;font-size:19px}
+.brand b{font-size:18px;letter-spacing:.5px;display:block;line-height:1.2}
+.brand span{font-size:11px;color:#94a3b8;letter-spacing:.18em}
+.nav{display:flex;gap:4px;flex-wrap:wrap;margin-left:8px}
+.nav a{color:#cbd5e1;font-size:14px;padding:7px 12px;border-radius:9px;font-weight:500;transition:.16s}
+.nav a:hover{color:#fff;background:rgba(255,255,255,.08)}
+.hd-tools{display:flex;align-items:center;gap:12px;margin-left:auto}
+.search{display:flex;align-items:center;gap:8px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);border-radius:999px;padding:7px 8px 7px 14px;transition:.2s}
+.search:focus-within{border-color:var(--accent);background:rgba(255,255,255,.13)}
+.search input{background:none;border:none;outline:none;color:#fff;font-size:13.5px;width:150px}
+.search input::placeholder{color:#94a3b8}
+.search button{background:var(--accent);color:#fff;border-radius:50%;width:28px;height:28px;display:grid;place-items:center;font-size:13px;flex:none}
+.burger{display:none;color:#fff;font-size:22px;padding:6px 10px;border:1px solid rgba(255,255,255,.2);border-radius:10px}
+.search-feedback{display:none;color:#7dd3fc;font-size:12px;padding:0 0 10px;text-align:right}
+
+/* ---------- HERO 全幅主视觉 + 浮动文字 ---------- */
+.hero{position:relative;background:#0b1120;color:#fff;overflow:hidden;isolation:isolate}
+.hero-bg{position:absolute;inset:0;z-index:-2}
+.hero-bg img{width:100%;height:100%;object-fit:cover;opacity:.58}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(100deg,rgba(8,12,24,.95) 0%,rgba(8,12,24,.82) 42%,rgba(8,12,24,.35) 100%)}
+.hero-inner{padding:64px 0 70px;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:48px;align-items:center}
+.hero h1{font-size:clamp(30px,4.1vw,52px);line-height:1.16;letter-spacing:-1px;margin:16px 0 18px}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero .lead{color:#cbd5e1;font-size:16.5px;max-width:600px}
+.hero-btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.hero-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:36px;max-width:560px}
+.hstat{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:14px 16px}
+.hstat b{display:block;font-size:clamp(20px,2.2vw,26px);color:#fff;letter-spacing:-.5px}
+.hstat span{font-size:12px;color:#94a3b8}
+.hero-visual{position:relative}
+.hero-visual .big{border-radius:20px;overflow:hidden;box-shadow:var(--shadow-lg);border:1px solid rgba(255,255,255,.16);aspect-ratio:16/10;background:#111c33}
+.hero-visual .big img{width:100%;height:100%;object-fit:cover}
+.hero-float{position:absolute;left:-18px;bottom:-22px;background:#fff;color:var(--ink);border-radius:14px;padding:12px 16px;box-shadow:var(--shadow-lg);display:flex;gap:10px;align-items:center;font-size:13px;max-width:250px}
+.hero-float .pulse{width:9px;height:9px;border-radius:50%;background:#16a34a;box-shadow:0 0 0 4px rgba(22,163,74,.18);flex:none}
+.hero-float b{display:block;font-size:13.5px}
+.hero-float span{color:var(--muted);font-size:11.5px}
+
+/* ---------- 通用 section ---------- */
+section.block{padding:62px 0}
+section.block.tint{background:#fff}
+section.block.dark{background:var(--bg);color:#fff}
+section.block.dark p{color:#94a3b8}
+section.block.dark .sec-head p{color:#94a3b8}
+section.block.dark h2,section.block.dark h3{color:#fff}
+.divider{height:1px;background:var(--line)}
+
+/* ---------- 焦点内容 ---------- */
+.focus-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:26px}
+.focus-lead{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;transition:transform .2s ease,box-shadow .2s ease}
+.focus-lead:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg)}
+.focus-lead .cover{aspect-ratio:16/9;overflow:hidden;background:#0f172a}
+.focus-lead .cover img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.focus-lead:hover .cover img{transform:scale(1.04)}
+.focus-lead .body{padding:20px 22px 22px}
+.focus-lead h3{font-size:21px;margin:8px 0 8px}
+.focus-lead p{font-size:14px}
+.focus-list{display:flex;flex-direction:column;gap:14px}
+.focus-item{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px;align-items:center;transition:.2s}
+.focus-item:hover{border-color:var(--accent);transform:translateX(3px)}
+.focus-item h3{font-size:16px;margin-bottom:4px}
+.focus-item p{font-size:13px;color:var(--muted);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.focus-item .meta{font-size:12px;color:var(--muted);margin-top:6px;display:flex;gap:12px;flex-wrap:wrap}
+.focus-item .go{width:36px;height:36px;border-radius:50%;background:var(--accent-soft);color:var(--accent-deep);display:grid;place-items:center;flex:none;font-weight:800}
+
+/* ---------- 视频流 三列 ---------- */
+.video-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.vcard{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s,border-color .2s}
+.vcard:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#cbd5e1}
+.vcard .thumb{position:relative;aspect-ratio:16/9;overflow:hidden;background:#0f172a}
+.vcard .thumb img{width:100%;height:100%;object-fit:cover}
+.vcard .thumb .play{position:absolute;right:10px;bottom:10px;background:rgba(15,23,42,.78);color:#fff;font-size:11.5px;padding:3px 9px;border-radius:999px;font-weight:600}
+.vcard .thumb .cat{position:absolute;left:10px;top:10px;background:rgba(249,115,22,.94);color:#fff;font-size:11px;padding:3px 9px;border-radius:999px;font-weight:700}
+.vcard .body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.vcard h3{font-size:16.5px;line-height:1.45}
+.vcard p{font-size:13px;color:var(--muted);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.vcard .authorline{font-size:12.5px;color:var(--ink-soft);display:flex;align-items:center;gap:7px}
+.avatar-dot{width:22px;height:22px;border-radius:50%;display:grid;place-items:center;font-size:11px;color:#fff;font-weight:800;flex:none}
+.vcard .stats{display:flex;gap:14px;font-size:12px;color:var(--muted);margin-top:auto;padding-top:8px;border-top:1px dashed var(--line);flex-wrap:wrap}
+.vcard .actions{display:flex;gap:8px;margin-top:10px}
+.mini-btn{font-size:12px;padding:5px 11px;border-radius:999px;border:1px solid var(--line);color:var(--ink-soft);transition:.16s;display:inline-flex;align-items:center;gap:5px}
+.mini-btn:hover{border-color:var(--accent);color:var(--accent-deep)}
+.mini-btn.on{background:var(--accent-soft);border-color:var(--accent);color:var(--accent-deep);font-weight:700}
+
+/* ---------- 专题 ---------- */
+.topic-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.topic{border-radius:var(--radius);padding:22px;background:linear-gradient(180deg,#fff,#f8fafc);border:1px solid var(--line);display:flex;flex-direction:column;gap:10px;transition:.2s}
+.topic:hover{border-color:var(--accent);box-shadow:var(--shadow)}
+.topic .status{font-size:11.5px;font-weight:700;letter-spacing:.06em;color:#0e7490;background:rgba(34,211,238,.12);display:inline-block;padding:3px 9px;border-radius:999px;align-self:flex-start}
+.topic h3{font-size:17px}
+.topic ul{list-style:none;display:flex;flex-direction:column;gap:7px;margin-top:4px}
+.topic li{font-size:13px;color:var(--ink-soft);padding-left:15px;position:relative}
+.topic li::before{content:"";position:absolute;left:0;top:9px;width:6px;height:6px;border-radius:2px;background:var(--accent)}
+
+/* ---------- 关键词解析 长文 ---------- */
+.parse{background:#fff;border:1px solid var(--line);border-radius:20px;padding:clamp(22px,3.4vw,40px);box-shadow:var(--shadow)}
+.parse h2{margin-bottom:8px}
+.parse .parse-lead{font-size:15px;color:var(--muted);margin-bottom:22px;max-width:820px}
+.parse-cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px}
+.parse h3{font-size:18px;margin-bottom:8px;padding-left:12px;border-left:4px solid var(--accent)}
+.parse p{font-size:14.5px;margin-bottom:12px}
+.parse .highlight{background:#fff7ed;border:1px solid #fed7aa;border-radius:12px;padding:14px 18px;font-size:14px;color:#9a3412;margin-top:6px}
+
+/* ---------- 作者 双列简介 ---------- */
+.author-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.author-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px;display:grid;grid-template-columns:64px minmax(0,1fr);gap:16px;transition:.2s}
+.author-card:hover{box-shadow:var(--shadow);border-color:#cbd5e1;transform:translateY(-3px)}
+.author-card .ava{width:64px;height:64px;border-radius:18px;display:grid;place-items:center;font-size:23px;font-weight:900;color:#fff}
+.author-card h3{font-size:17px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.author-card h3 .v{font-size:10.5px;font-weight:700;color:#0e7490;background:rgba(34,211,238,.14);padding:2px 7px;border-radius:6px}
+.author-card .field{font-size:12.5px;color:var(--accent-deep);font-weight:600;margin:2px 0 8px}
+.author-card p{font-size:13.2px;color:var(--muted)}
+.author-card .nums{display:flex;gap:18px;margin-top:12px;font-size:12.5px;color:var(--ink-soft)}
+.author-card .nums b{font-size:15px;color:var(--ink);display:block;line-height:1.2}
+
+/* ---------- 榜单 ---------- */
+.rank-wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:26px;align-items:start}
+.rank-list{list-style:none;display:flex;flex-direction:column;gap:10px}
+.rank-item{display:grid;grid-template-columns:34px minmax(0,1fr) auto;gap:14px;align-items:center;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:12px;padding:12px 16px;transition:.2s}
+.rank-item:hover{background:rgba(255,255,255,.1);transform:translateX(3px)}
+.rank-item .no{font-weight:900;font-size:16px;color:#64748b;text-align:center}
+.rank-item:nth-child(1) .no{color:var(--accent)}
+.rank-item:nth-child(2) .no{color:#fbbf24}
+.rank-item:nth-child(3) .no{color:#a3e635}
+.rank-item h3{font-size:14.5px;color:#fff;margin-bottom:2px}
+.rank-item span{font-size:12px;color:#94a3b8}
+.rank-item .score{font-size:13px;font-weight:800;color:var(--cyan)}
+.rank-side{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:16px;padding:22px}
+.rank-side h3{font-size:16px;margin-bottom:12px}
+.rank-side .bar{margin-bottom:14px}
+.rank-side .bar span{display:flex;justify-content:space-between;font-size:12.5px;color:#cbd5e1;margin-bottom:6px}
+.rank-side .track{height:7px;border-radius:999px;background:rgba(255,255,255,.12);overflow:hidden}
+.rank-side .fill{height:100%;border-radius:999px;background:linear-gradient(90deg,var(--accent),#fbbf24)}
+
+/* ---------- 评论区 双列短评 ---------- */
+.comment-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.cmt{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 20px;display:flex;flex-direction:column;gap:8px}
+.cmt .top{display:flex;align-items:center;gap:10px}
+.cmt .top .avatar-dot{width:30px;height:30px;font-size:13px}
+.cmt .top b{font-size:13.5px}
+.cmt .top .time{margin-left:auto;font-size:11.5px;color:var(--muted)}
+.cmt p{font-size:13.5px;color:var(--ink-soft)}
+.cmt .foot{font-size:12px;color:var(--muted);display:flex;gap:12px;align-items:center}
+.cmt .foot button{font-size:12px;color:var(--muted)}
+.cmt .foot button:hover{color:var(--accent-deep)}
+
+/* ---------- FAQ ---------- */
+.faq{display:flex;flex-direction:column;gap:12px;max-width:900px}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 18px;transition:.2s}
+.faq details[open]{border-color:var(--accent);box-shadow:var(--shadow)}
+.faq summary{cursor:pointer;font-weight:700;font-size:15px;color:var(--ink);list-style:none;display:flex;align-items:center;justify-content:space-between;gap:14px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:19px;color:var(--accent);font-weight:400;flex:none}
+.faq details[open] summary::after{content:"−"}
+.faq details p{font-size:14px;color:var(--muted);margin-top:10px}
+
+/* ---------- 动态 / 合作 ---------- */
+.news-list{display:flex;flex-direction:column;gap:0}
+.news-item{display:grid;grid-template-columns:96px minmax(0,1fr);gap:16px;padding:16px 0;border-bottom:1px dashed var(--line);align-items:baseline}
+.news-item:last-child{border-bottom:none}
+.news-item time{font-size:12.5px;color:var(--accent-deep);font-weight:700}
+.news-item h3{font-size:15.5px;margin-bottom:2px}
+.news-item p{font-size:13px;color:var(--muted)}
+.partner-row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.partner{border:1px solid var(--line);border-radius:12px;padding:18px 14px;text-align:center;background:#fff;transition:.2s}
+.partner:hover{border-color:var(--accent);background:var(--accent-soft)}
+.partner b{display:block;font-size:14px;color:var(--ink)}
+.partner span{font-size:11.5px;color:var(--muted)}
+
+/* ---------- 投稿 CTA ---------- */
+.cta{background:linear-gradient(120deg,#0f172a,#1e293b);border-radius:22px;padding:clamp(26px,4vw,46px);color:#fff;display:flex;gap:28px;align-items:center;justify-content:space-between;flex-wrap:wrap;box-shadow:var(--shadow-lg)}
+.cta h2{color:#fff;max-width:560px}
+.cta p{color:#94a3b8;margin-top:8px;max-width:600px;font-size:14.5px}
+.cta .btns{display:flex;gap:12px;flex-wrap:wrap}
+
+/* ---------- 页脚 ---------- */
+footer{background:#070c17;color:#94a3b8;padding:52px 0 26px;font-size:13.5px}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:30px;padding-bottom:34px;border-bottom:1px solid rgba(255,255,255,.09)}
+.foot-brand{display:flex;align-items:center;gap:10px;color:#fff;margin-bottom:12px}
+.foot-brand .mark{width:36px;height:36px;border-radius:10px;background:linear-gradient(135deg,#f97316,#22d3ee);display:grid;place-items:center;font-weight:900;color:#0b1120;font-size:17px}
+footer h4{color:#fff;font-size:14px;margin-bottom:12px}
+footer ul{list-style:none;display:flex;flex-direction:column;gap:8px}
+footer a:hover{color:var(--accent)}
+.foot-bottom{padding-top:22px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:12.5px}
+
+/* ---------- 回到顶部 & Toast ---------- */
+#toTop{position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;background:var(--accent);color:#fff;display:none;place-items:center;font-size:18px;box-shadow:0 12px 28px rgba(249,115,22,.4);z-index:70;transition:.2s}
+#toTop:hover{background:var(--accent-deep);transform:translateY(-3px)}
+#toTop.show{display:grid}
+#toast{position:fixed;left:50%;bottom:30px;transform:translate(-50%,20px);background:#0f172a;color:#fff;padding:11px 22px;border-radius:999px;font-size:13.5px;opacity:0;pointer-events:none;transition:.25s;z-index:90;box-shadow:var(--shadow-lg);max-width:88vw;text-align:center}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* modal */
+.modal-mask{position:fixed;inset:0;background:rgba(8,12,24,.62);backdrop-filter:blur(3px);display:none;place-items:center;z-index:100;padding:20px}
+.modal-mask.show{display:grid}
+.modal{background:#fff;border-radius:18px;width:min(520px,100%);padding:26px;box-shadow:var(--shadow-lg);max-height:86vh;overflow:auto}
+.modal h3{font-size:19px;margin-bottom:6px}
+.modal .sub{font-size:13px;color:var(--muted);margin-bottom:18px}
+.modal label{display:block;font-size:13px;font-weight:700;margin-bottom:6px;color:var(--ink)}
+.modal input,.modal textarea,.modal select{width:100%;border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-family:inherit;font-size:14px;outline:none;margin-bottom:14px;background:#f8fafc;color:var(--ink)}
+.modal input:focus,.modal textarea:focus,.modal select:focus{border-color:var(--accent);background:#fff}
+.modal textarea{resize:vertical;min-height:88px}
+.modal .mbtns{display:flex;gap:10px;justify-content:flex-end}
+.modal .close{float:right;font-size:20px;color:var(--muted);line-height:1}
+
+@media(max-width:980px){
+  .hero-inner{grid-template-columns:minmax(0,1fr);gap:34px;padding:44px 0 54px}
+  .hero-float{position:static;margin-top:16px;max-width:none}
+  .focus-grid,.rank-wrap,.parse-cols{grid-template-columns:minmax(0,1fr)}
+  .video-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .topic-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .foot-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .partner-row{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:760px){
+  :root{--head-h:104px}
+  .burger{display:block;margin-left:auto}
+  .nav{display:none;position:absolute;left:0;right:0;top:100%;background:#0b1120;padding:12px 4%;flex-direction:column;gap:4px;border-bottom:1px solid rgba(255,255,255,.1);box-shadow:var(--shadow-lg)}
+  .nav.open{display:flex}
+  .hd{position:relative;flex-wrap:wrap}
+  .hd-tools{width:100%;margin-left:0;order:3}
+  .search{flex:1}
+  .search input{width:100%}
+  .video-grid,.topic-grid,.author-grid,.comment-grid{grid-template-columns:minmax(0,1fr)}
+  .hero-stats{grid-template-columns:minmax(0,1fr)}
+  .hero h1{font-size:clamp(27px,7vw,36px)}
+  .news-item{grid-template-columns:minmax(0,1fr);gap:4px}
+  .foot-grid{grid-template-columns:minmax(0,1fr)}
+  section.block{padding:44px 0}
+  .notice .notice-links{display:none}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="sticky-shell">
+  <div class="notice" role="status" aria-live="polite">
+    <div class="wrap">
+      <span class="dot" aria-hidden="true"></span>
+      <span><strong>官方发布</strong>：《长风渡口》第12-16集高清正版已上线，同步开启「剧集深度解析」专栏</span>
+      <span class="notice-links">
+        <a href="#videos">查看更新</a>
+        <a href="#topics">订阅专题</a>
+        <a href="#contact">投稿报名</a>
+      </span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="wrap hd">
+      <a class="brand" href="#top" aria-label="贝贝33影院首页">
+        <span class="mark" aria-hidden="true">贝</span>
+        <span><b>贝贝33影院</b><span>OFFICIAL · 品牌官网</span></span>
+      </a>
+      <nav class="nav" id="nav" aria-label="主导航">
+        <a href="#focus">焦点推荐</a>
+        <a href="#videos">热播剧集</a>
+        <a href="#topics">专题企划</a>
+        <a href="#authors">创作者</a>
+        <a href="#rank">口碑榜单</a>
+        <a href="#comments">用户评价</a>
+        <a href="#faq">帮助中心</a>
+      </nav>
+      <div class="hd-tools">
+        <div class="search">
+          <input type="search" id="searchInput" placeholder="搜索剧集 / 创作者 / 专题" aria-label="站内搜索">
+          <button id="searchBtn" aria-label="执行搜索">🔍</button>
+        </div>
+        <button class="burger" id="burger" aria-label="展开导航" aria-expanded="false">☰</button>
+      </div>
+    </div>
+    <div class="wrap" style="padding-bottom:8px"><div class="search-feedback" id="searchFeedback"></div></div>
+  </header>
+</div>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-label="品牌首屏">
+    <div class="hero-bg" aria-hidden="true">
+      <img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1600 900'%3E%3Cdefs%3E%3ClinearGradient id='g1' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%230b1120'/%3E%3Cstop offset='0.55' stop-color='%23162a4a'/%3E%3Cstop offset='1' stop-color='%232c1a10'/%3E%3C/linearGradient%3E%3CradialGradient id='g2' cx='0.7' cy='0.35' r='0.6'%3E%3Cstop offset='0' stop-color='%23f97316' stop-opacity='0.55'/%3E%3Cstop offset='1' stop-color='%23f97316' stop-opacity='0'/%3E%3C/radialGradient%3E%3C/defs%3E%3Crect width='1600' height='900' fill='url(%23g1)'/%3E%3Crect width='1600' height='900' fill='url(%23g2)'/%3E%3Cg opacity='0.5'%3E%3Crect x='120' y='260' width='360' height='240' rx='12' fill='%23ffffff' opacity='0.06'/%3E%3Crect x='520' y='180' width='420' height='280' rx='12' fill='%23ffffff' opacity='0.05'/%3E%3Crect x='980' y='300' width='460' height='300' rx='12' fill='%23ffffff' opacity='0.06'/%3E%3C/g%3E%3Cg fill='%23f97316' opacity='0.8'%3E%3Ccircle cx='1080' cy='210' r='9'/%3E%3Ccircle cx='1380' cy='420' r='6'/%3E%3Ccircle cx='300' cy='620' r='7'/%3E%3C/g%3E%3Cpath d='M0 780 Q400 700 800 780 T1600 760 L1600 900 L0 900 Z' fill='%230b1120' opacity='0.55'/%3E%3C/svg%3E" alt="贝贝33影院品牌主视觉：深色剧场幕布与橙色光影交织的播放空间">
+    </div>
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">贝贝33影院 · 官方网站</span>
+        <h1>贝贝33影院<em>电视剧免费在线看</em></h1>
+        <p class="lead">作为深耕在线视频领域的原创品牌，贝贝33影院官方网站致力于为观众与企业搭建高品质内容生态，聚合高清正版剧集、深度影评与创作者社区，让每一次打开都值得信赖。</p>
+        <div class="hero-btns">
+          <a href="#videos" class="btn btn-primary">立即观看热播剧集 →</a>
+          <a href="#topics" class="btn btn-ghost">浏览官方专题</a>
+          <button class="btn btn-ghost" data-modal="submitModal" type="button">创作者投稿</button>
+        </div>
+        <div class="hero-stats">
+          <div class="hstat"><b data-count="12800">12,800+</b><span>高清剧集集数</span></div>
+          <div class="hstat"><b data-count="460">460+</b><span>签约创作者</span></div>
+          <div class="hstat"><b data-count="98">98%</b><span>用户口碑好评</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="big">
+          <img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 500'%3E%3Cdefs%3E%3ClinearGradient id='h1' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%231e293b'/%3E%3Cstop offset='1' stop-color='%230f172a'/%3E%3C/linearGradient%3E%3ClinearGradient id='h2' x1='0' y1='0' x2='1' y2='0'%3E%3Cstop offset='0' stop-color='%23f97316'/%3E%3Cstop offset='1' stop-color='%2322d3ee'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='800' height='500' fill='url(%23h1)'/%3E%3Cg%3E%3Crect x='60' y='300' width='680' height='120' rx='14' fill='%23ffffff' opacity='0.07'/%3E%3Crect x='90' y='330' width='180' height='60' rx='8' fill='url(%23h2)' opacity='0.85'/%3E%3Crect x='300' y='330' width='380' height='10' rx='5' fill='%23ffffff' opacity='0.35'/%3E%3Crect x='300' y='356' width='260' height='10' rx='5' fill='%23ffffff' opacity='0.2'/%3E%3Crect x='300' y='382' width='300' height='10' rx='5' fill='%23ffffff' opacity='0.2'/%3E%3C/g%3E%3Cg%3E%3Ccircle cx='400' cy='170' r='62' fill='%23f97316' opacity='0.92'/%3E%3Cpath d='M382 140 L432 170 L382 200 Z' fill='%230b1120'/%3E%3C/g%3E%3Cg fill='%2322d3ee' opacity='0.8'%3E%3Crect x='120' y='150' width='90' height='12' rx='6'/%3E%3Crect x='120' y='178' width='140' height='12' rx='6'/%3E%3Crect x='120' y='206' width='70' height='12' rx='6'/%3E%3C/g%3E%3Cg%3E%3Crect x='600' y='120' width='130' height='90' rx='10' fill='%23ffffff' opacity='0.12'/%3E%3Crect x='620' y='140' width='90' height='8' rx='4' fill='%23ffffff' opacity='0.5'/%3E%3Crect x='620' y='158' width='60' height='8' rx='4' fill='%23ffffff' opacity='0.35'/%3E%3C/g%3E%3C/svg%3E" alt="贝贝33影院首屏主视觉：播放播放器界面与光影构成的品牌海报">
+        </div>
+        <div class="hero-float">
+          <span class="pulse" aria-hidden="true"></span>
+          <div><b>官方网站持续运营中</b><span>每日 10:00 更新剧集内容</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 焦点推荐 -->
+  <section class="block" id="focus">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">FOCUS · 焦点内容</span>
+          <h2>本周官方编辑精选：值得一看的剧集</h2>
+        </div>
+        <p>由贝贝33影院内容团队与资深剧评人共同筛选，聚焦剧集叙事、表演细节与画面质感，为观众提供高品质的观看指引。</p>
+      </div>
+      <div class="focus-grid">
+        <article class="focus-lead">
+          <div class="cover">
+            <img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 506'%3E%3Cdefs%3E%3ClinearGradient id='f1' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23172b45'/%3E%3Cstop offset='1' stop-color='%230b1120'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='900' height='506' fill='url(%23f1)'/%3E%3Cg%3E%3Crect x='0' y='330' width='900' height='176' fill='%23f97316' opacity='0.18'/%3E%3Cpath d='M0 340 L900 300 L900 506 L0 506 Z' fill='%230b1120' opacity='0.6'/%3E%3C/g%3E%3Cg%3E%3Crect x='360' y='120' width='180' height='240' rx='18' fill='%23ffffff' opacity='0.08'/%3E%3Ccircle cx='450' cy='200' r='42' fill='%23f97316' opacity='0.9'/%3E%3Cpath d='M438 182 L472 200 L438 218 Z' fill='%23fff'/%3E%3Crect x='390' y='270' width='120' height='9' rx='4' fill='%23ffffff' opacity='0.42'/%3E%3Crect x='410' y='290' width='80' height='9' rx='4' fill='%23ffffff' opacity='0.26'/%3E%3C/g%3E%3Cg fill='%2322d3ee' opacity='0.75'%3E%3Crect x='70' y='80' width='120' height='10' rx='5'/%3E%3Crect x='70' y='106' width='72' height='10' rx='5'/%3E%3C/g%3E%3Cg fill='%23ffffff' opacity='0.16'%3E%3Crect x='690' y='360' width='150' height='80' rx='10'/%3E%3Crect x='720' y='388' width='90' height='8' rx='4'/%3E%3Crect x='720' y='408' width='60' height='8' rx='4'/%3E%3C/g%3E%3C/svg%3E" alt="焦点剧集《长风渡口》官方海报：暗蓝背景中的播放器与人物剪影">
+          </div>
+          <div class="body">
+            <span class="tag">官方重点推荐 · 剧情长剧</span>
+            <h3>《长风渡口》：一次关于离别与重逢的当代表达</h3>
+            <p>剧集以江畔小城为舞台，用克制的镜头语言讲述三代人的迁徙与守望。贝贝33影院为该剧搭建了完整的高清剧集库与逐集解析专题，配合幕后主创访谈，帮助观众理解沉静叙事背后的情感力量。</p>
+            <div class="focus-item-meta" style="display:flex;gap:16px;margin-top:14px;font-size:12.5px;color:var(--muted);flex-wrap:wrap">
+              <span>导演：陆知远</span><span>全 24 集</span><span>口碑 9.4</span>
+            </div>
+            <div style="display:flex;gap:10px;margin-top:14px;flex-wrap:wrap">
+              <a href="#videos" class="btn btn-primary" style="padding:9px 18px">进入剧集库</a>
+              <button class="btn btn-line" style="padding:9px 18px" data-modal="submitModal">参与讨论</button>
+            </div>
+          </div>
+        </article>
+
+        <div class="focus-list">
+          <a class="focus-item" href="#videos">
+            <div>
+              <h3>《山海来信》：一封写给远行者的一千封信</h3>
+              <p>以书信为线索的公路剧集，跨越多座城市记录普通人的出发与归来，画面调色极具胶片呼吸感。</p>
+              <div class="meta"><span>剧情 · 旅行</span><span>共 18 集</span><span>口碑 9.1</span></div>
+            </div>
+            <span class="go" aria-hidden="true">→</span>
+          </a>
+          <a class="focus-item" href="#videos">
+            <div>
+              <h3>《灶间四季》：一间小厨房里的家庭编年史</h3>
+              <p>用六道家常菜串起时间线，剧集把烹饪过程拍得克制又温暖，适合在晚饭后慢慢看完一集。</p>
+              <div class="meta"><span>生活 · 美食</span><span>共 12 集</span><span>口碑 9.0</span></div>
+            </div>
+            <span class="go" aria-hidden="true">→</span>
+          </a>
+          <a class="focus-item" href="#videos">
+            <div>
+              <h3>《深夜检修站》：城市深夜里的另一种职业叙事</h3>
+              <p>聚焦夜间工作者群体的纪实剧集，用冷静的观察视角记录城市不间断运转背后的普通人。</p>
+              <div class="meta"><span>纪实 · 职场</span><span>共 10 集</span><span>口碑 8.9</span></div>
+            </div>
+            <span class="go" aria-hidden="true">→</span>
+          </a>
+          <a class="focus-item" href="#videos">
+            <div>
+              <h3>《海边图书馆》：一档关于书与海边的慢综艺剧</h3>
+              <p>在海岸线旁搭起一间小小图书馆，嘉宾与读者分享阅读与人生，适合在周末安静地看。</p>
+              <div class="meta"><span>慢生活 · 文化</span><span>共 8 集</span><span>口碑 8.8</span></div>
+            </div>
+            <span class="go" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 热播剧集 视频流 -->
+  <section class="block tint" id="videos">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">ON AIR · 视频内容</span>
+          <h2>热播剧集与原创高清视频</h2>
+        </div>
+        <p>贝贝33影院官方网站每日持续运营并更新内容，剧集条目支持清晰度标记与创作者追踪，以下为近期高讨论度的精选作品。</p>
+      </div>
+      <div class="video-grid" id="videoGrid">
+
+        <article class="vcard">
+          <div class="thumb">
+            <img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 360'%3E%3Cdefs%3E%3ClinearGradient id='v1' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%231c2d47'/%3E%3Cstop offset='1' stop-color='%230b1120'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='640' height='360' fill='url(%23v1)'/%3E%3Crect x='210' y='100' width='220' height='160' rx='12' fill='%23ffffff' opacity='0.08'/%3E%3Ccircle cx='320' cy='180' r='34' fill='%23f97316'/%3E%3Cpath d='M310 164 L338 180 L310 196 Z' fill='%23fff'/%3E%3Cg fill='%2322d3ee' opacity='0.7'%3E%3Crect x='60' y='60' width='90' height='8' rx='4'/%3E%3Crect x='60' y='80' width='60' height='8' rx='4'/%3E%3C/g%3E%3Cg fill='%23ffffff' opacity='0.14'%3E%3Crect x='60' y='280' width='520' height='8' rx='4'/%3E%3Crect x='60' y='300' width='360' height='8' rx='4'/%3E%3C/g%3E%3C/svg%3E" alt="《长风渡口》第一集高清封面：暖橙色播放按钮">
+            <span class="cat">剧情长剧</span>
+            <span class="play">高清 1080P</span>
+          </div>
+          <div class="body">
+            <h3>长风渡口 · 第 01 集：渡船靠岸的那一天</h3>
+            <p>开篇以一场清晨的渡船戏定调，人物关系在沉默中铺开，导演用大量固定机位呈现小城的时间感。</p>
+            <div class="authorline"><span class="avatar-dot" style="background:#f97316">陆</span>创作者：陆知远</div>
+            <div class="stats"><span>▶ 52.4万</span><span>♥ 3.2万</span><span>★ 1.8万</span></div>
+            <div class="actions">
+              <button class="mini-btn like-btn" type="button">♥ 点赞</button>
+              <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+              <button class="mini-btn share-btn" type="button">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="vcard">
+          <div class="thumb">
+            <img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 360'%3E%3Cdefs%3E%3ClinearGradient id='v2' x1='0' y1='1' x2='1' y2='0'%3E%3Cstop offset='0' stop-color='%230f3838'/%3E%3Cstop offset='1' stop-color='%2306203a'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='640' height='360' fill='url(%23v2)'/%3E%3Cpath d='M0 300 Q160 240 320 300 T640 280 L640 360 L0 360 Z' fill='%2322d3ee' opacity='0.22'/%3E%3Cpath d='M0 330 Q180 280 360 330 T640 320 L640 360 L0 360 Z' fill='%2322d3ee' opacity='0.32'/%3E%3Cg%3E%3Ccircle cx='500' cy='110' r='46' fill='%23fbbf24' opacity='0.8'/%3E%3C/g%3E%3Cg fill='%23ffffff' opacity='0.16'%3E%3Crect x='70' y='90' width='160' height='10' rx='5'/%3E%3Crect x='70' y='116' width='100' height='10' rx='5'/%3E%3C/g%3E%3C/svg%3E" alt="《山海来信》海报：青蓝色海面与落日构成的公路画面">
+            <span class="cat">公路剧集</span>
+            <span class="play">高清 4K</span>
+          </div>
+          <div class="body">
+            <h3>山海来信 · 第 03 集：在高原邮局写一封信</h3>
+            <p>镜头跟随主人公走进海拔三千米的邮局，讲述一封寄往远方却迟到了十年的信。</p>
+            <div class="authorline"><span class="avatar-dot" style="background:#0e7490">沈</span>创作者：沈漫</div>
+            <div class="stats"><span>▶ 41.7万</span><span>♥ 2.6万</span><span>★ 1.4万</span></div>
+            <div class="actions">
+              <button class="mini-btn like-btn" type="button">♥ 点赞</button>
+              <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+              <button class="mini-btn share-btn" type="button">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="vcard">
+          <div class="thumb">
+            <img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 360'%3E%3Cdefs%3E%3ClinearGradient id='v3' x1='0' y1='0' x2='1' y2='0'%3E%3Cstop offset='0' stop-color='%23431c0c'/%3E%3Cstop offset='1' stop-color='%231f1006'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='640' height='360' fill='url(%23v3)'/%3E%3Cg%3E%3Crect x='0' y='240' width='640' height='120' fill='%23f97316' opacity='0.14'/%3E%3Crect x='180' y='140' width='280' height='120' rx='16' fill='%23ffffff' opacity='0.09'/%3E%3Ccircle cx='320' cy='200' r='38' fill='%23f97316'/%3E%3Cpath d='M310 183 L338 200 L310 217 Z' fill='%23fff'/%3E%3C/g%3E%3Cg fill='%23fbbf24' opacity='0.85'%3E%3Ccircle cx='90' cy='90' r='6'/%3E%3Ccircle cx='540' cy='70' r='5'/%3E%3C/g%3E%3Cg fill='%23ffffff' opacity='0.2'%3E%3Crect x='70' y='300' width='200' height='8' rx='4'/%3E%3Crect x='70' y='320' width='120' height='8' rx='4'/%3E%3C/g%3E%3C/svg%3E" alt="《灶间四季》封面：暖橙色的厨房与热气氛围画面">
+            <span class="cat">生活剧集</span>
+            <span class="play">高清 1080P</span>
+          </div>
+          <div class="body">
+            <h3>灶间四季 · 第 02 集：一碗腌笃鲜的来处</h3>
+            <p>从菜市场挑笋开始，到灶火慢慢升起，一集电视剧把家庭饭桌上的时间拍得格外细致。</p>
+            <div class="authorline"><span class="avatar-dot" style="background:#b45309">顾</span>创作者：顾小满</div>
+            <div class="stats"><span>▶ 33.9万</span><span>♥ 2.1万</span><span>★ 1.1万</span></div>
+            <div class="actions">
+              <button class="mini-btn like-btn" type="button">♥ 点赞</button>
+              <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+              <button class="mini-btn share-btn" type="button">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="vcard">
+          <div class="thumb">
+            <img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 360'%3E%3Cdefs%3E%3ClinearGradient id='v4' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23143a2a'/%3E%3Cstop offset='1' stop-color='%230a1f18'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='640' height='360' fill='url(%23v4)'/%3E%3Cg stroke='%23a3e635' stroke-width='2' opacity='0.6'%3E%3Cpath d='M80 260 L200 140 L320 260 L440 140 L560 260' fill='none'/%3E%3C/g%3E%3Cg fill='%23a3e635' opacity='0.9'%3E%3Ccircle cx='200' cy='140' r='8'/%3E%3Ccircle cx='440' cy='140' r='8'/%3E%3C/g%3E%3Cg fill='%23ffffff' opacity='0.18'%3E%3Crect x='70' y='60' width='150' height='10' rx='5'/%3E%3Crect x='70' y='86' width='90' height='10' rx='5'/%3E%3C/g%3E%3Crect x='360' y='290' width='210' height='9' rx='4' fill='%23ffffff' opacity='0.16'/%3E%3C/svg%3E" alt="《深夜检修站》封面：墨绿色背景下的线路图与检修灯光">
+            <span class="cat">纪实剧集</span>
+            <span class="play">高清 1080P</span>
+          </div>
+          <div class="body">
+            <h3>深夜检修站 · 第 01 集：零点之后的第一盏灯</h3>
+            <p>跟着检修班组走进地下管廊，记录城市深夜的另一面，也记录普通劳动者的职业尊严。</p>
+            <div class="authorline"><span class="avatar-dot" style="background:#3f6212">程</span>创作者：程野</div>
+            <div class="stats"><span>▶ 28.5万</span><span>♥ 1.9万</span><span>★ 0.9万</span></div>
+            <div class="actions">
+              <button class="mini-btn like-btn" type="button">♥ 点赞</button>
+              <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+              <button class="mini-btn share-btn" type="button">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="vcard">
+          <div class="thumb">
+            <img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 360'%3E%3Cdefs%3E%3ClinearGradient id='v5' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23201a44'/%3E%3Cstop offset='1' stop-color='%230d0a24'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='640' height='360' fill='url(%23v5)'/%3E%3Cg%3E%3Crect x='90' y='90' width='150' height='180' rx='10' fill='%23ffffff' opacity='0.08'/%3E%3Crect x='270' y='120' width='120' height='150' rx='10' fill='%23ffffff' opacity='0.1'/%3E%3Crect x='420' y='80' width='140' height='190' rx='10' fill='%23ffffff' opacity='0.07'/%3E%3C/g%3E%3Cg fill='%23c084fc' opacity='0.85'%3E%3Ccircle cx='165' cy='150' r='9'/%3E%3Ccircle cx='330' cy='170' r='7'/%3E%3Ccircle cx='490' cy='140' r='8'/%3E%3C/g%3E%3Crect x='90' y='300' width='400' height='9' rx='4' fill='%23ffffff' opacity='0.18'/%3E%3C/svg%3E" alt="《海边图书馆》封面：紫蓝色书架与海边阅读场景">
+            <span class="cat">慢综艺</span>
+            <span class="play">高清 4K</span>
+          </div>
+          <div class="body">
+            <h3>海边图书馆 · 第 04 集：读一本关于告别的书</h3>
+            <p>嘉宾与读者围坐分享，聊到阅读如何陪伴自己度过人生中的低谷时刻，情绪真实克制。</p>
+            <div class="authorline"><span class="avatar-dot" style="background:#7c3aed">林</span>创作者：林一川</div>
+            <div class="stats"><span>▶ 21.3万</span><span>♥ 1.5万</span><span>★ 0.8万</span></div>
+            <div class="actions">
+              <button class="mini-btn like-btn" type="button">♥ 点赞</button>
+              <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+              <button class="mini-btn share-btn" type="button">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="vcard">
+          <div class="thumb">
+            <img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 360'%3E%3Cdefs%3E%3ClinearGradient id='v6' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%230b1120'/%3E%3Cstop offset='1' stop-color='%231c2d47'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='640' height='360' fill='url(%23v6)'/%3E%3Cg%3E%3Crect x='0' y='250' width='640' height='110' fill='%23f97316' opacity='0.16'/%3E%3Crect x='240' y='110' width='160' height='140' rx='14' fill='%23ffffff' opacity='0.1'/%3E%3Ccircle cx='320' cy='180' r='30' fill='%23f97316'/%3E%3Cpath d='M311 166 L335 180 L311 194 Z' fill='%23fff'/%3E%3C/g%3E%3Cg fill='%2322d3ee' opacity='0.75'%3E%3Crect x='70' y='70' width='110' height='9' rx='4'/%3E%3Crect x='70' y='94' width='70' height='9' rx='4'/%3E%3C/g%3E%3C/svg%3E" alt="《城市漫游者》封面：深色城市天际线与播放器界面">
+            <span class="cat">城市探索</span>
+            <span class="play">高清 1080P</span>
+          </div>
+          <div class="body">
+            <h3>城市漫游者 · 第 07 集：一条老街的 24 小时</h3>
+            <p>从早市的第一声叫卖到深夜的收摊，记录一条老街在城市更新中的真实呼吸节奏。</p>
+            <div class="authorline"><span class="avatar-dot" style="background:#0e7490">苏</span>创作者：苏野</div>
+            <div class="stats"><span>▶ 18.6万</span><span>♥ 1.2万</span><span>★ 0.7万</span></div>
+            <div class="actions">
+              <button class="mini-btn like-btn" type="button">♥ 点赞</button>
+              <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+              <button class="mini-btn share-btn" type="button">分享</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 专题企划 -->
+  <section class="block" id="topics">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">SPECIAL · 专题企划</span>
+          <h2>官方专题企划：把剧集看得更深一层</h2>
+        </div>
+        <p>我们围绕贝贝33影院的精品内容组织专题，配合深度解析、创作幕后与行业观察，让观看不止于剧情本身。</p>
+      </div>
+      <div class="topic-grid">
+        <article class="topic">
+          <span class="status">更新中 · 已上线 6 期</span>
+          <h3>「剧集长镜头」深度解析计划</h3>
+          <p style="font-size:13.5px;color:var(--muted)">拆解优秀剧集中的长镜头调度、构图与声音设计，帮助观众理解影像语言的表达逻辑。</p>
+          <ul>
+            <li>《长风渡口》开篇渡船戏的调度拆解</li>
+            <li>《山海来信》自然光拍摄的取舍</li>
+            <li>《灶间四季》厨房场景的空间叙事</li>
+          </ul>
+        </article>
+        <article class="topic">
+          <span class="status">长期运营 · 每周更新</span>
+          <h3>「原创者说」创作者访谈专栏</h3>
+          <p style="font-size:13.5px;color:var(--muted)">由贝贝33影院编辑部主持，记录签约创作者的创作路径与真实思考，展现平台内容生态的多元与包容。</p>
+          <ul>
+            <li>陆知远：如何把沉默拍成一种语言</li>
+            <li>沈漫：在旅途中寻找剧集的节奏</li>
+            <li>顾小满：家庭叙事里的烟火气</li>
+          </ul>
+        </article>
+        <article class="topic">
+          <span class="status">报名进行中 · 12 月截止</span>
+          <h3>「城市摄像笔记」公开征集企划</h3>
+          <p style="font-size:13.5px;color:var(--muted)">面向所有用户开放投稿，用短片记录你所在的城市角落，入选作品将在官方渠道高清展映。</p>
+          <ul>
+            <li>征集主题：城市的光影与日常</li>
+            <li>作品要求：3-10 分钟原创短片</li>
+            <li>入选权益：官方推荐位与创作扶持</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 关键词解析长文 -->
+  <section class="block tint" id="parse">
+    <div class="wrap">
+      <div class="parse">
+        <span class="eyebrow">INSIGHT · 深度解析</span>
+        <h2 style="margin-top:8px">贝贝33影院与电视剧免费在线看：一个视频品牌的内容方法论</h2>
+        <p class="parse-lead">本篇由贝贝33影院官方网站内容研究组撰写，从观看体验、版权正版与内容生态三个角度，系统梳理我们如何理解并持续优化“电视剧免费在线看”这件事。</p>
+        <div class="parse-cols">
+          <div>
+            <h3>一、观看体验：从“能找到”到“看得舒服”</h3>
+            <p>“电视剧免费在线看”听起来只是入口问题，实际涉及清晰度、加载速度、剧集索引、集数连贯性以及跨设备的一致性。贝贝33影院在建设剧集库时，将每一部剧拆解为剧集条目、单集信息、创作者与剧评四条数据线，保证用户从搜索到播放的过程中路径清晰，不迷失在杂乱的信息里。</p>
+            <p>以《长风渡口》为例，官方剧集页不仅提供高清正版单集，还同步上线逐集解析与角色关系梳理。用户在观看过程中如果产生疑问，可以直接在同一页面找到官方解读，减少跳转带来的中断感。这种“剧集+解析”的双轨结构，是我们对在线看剧体验的一次具体回应。</p>
+            <h3>二、正版与原创：内容生态的底线与上限</h3>
+            <p>作为一家持续运营的视频品牌，我们始终坚持正版与原创两条腿走路。正版意味着内容来源清晰、播放质量可控、创作者权益可被保障；原创则意味着平台拥有自己的表达方式与审美判断。贝贝33影院每年投入固定比例的预算用于原创剧集与纪实内容孵化，并设立创作者扶持计划，让真正有价值的影像被看到。</p>
+            <p>在“电视剧免费在线看”的搜索语境中，用户最担心的往往是内容不完整、画质参差或者中途失效。针对这类顾虑，我们在剧集条目中标注清晰度与更新状态，并建立每日巡检机制，确保官方发布的内容长期可用。这也是我们理解“值得信赖”的方式：不是一句口号，而是每天的处理动作。</p>
+          </div>
+          <div>
+            <h3>三、社区与创作者：让观看成为一种双向关系</h3>
+            <p>视频平台的价值不止于播放。贝贝33影院把评论区、创作者主页和专题企划视为内容生态的三个支点。观众在观看后可以发布短评、参与投票与讨论；创作者可以看到真实反馈并调整后续创作；编辑团队则基于社区热度组织新的专题。三者循环起来，平台才真正具备持续生长的能力。</p>
+            <p>我们也在探索更多元的表达方式，比如「原创者说」访谈、城市影像征集与剧集长镜头解析。这些内容并不直接服务于播放量，但它们构建了用户对品牌的理解：贝贝33影院不只是一个看剧的地方，也是一个尊重影像、尊重创作者的专业平台。行业领先并非自封，而是由无数个具体内容累积出来的口碑。</p>
+            <h3>四、关于未来：保持匠心与克制</h3>
+            <p>在线视频行业变化很快，但我们相信有些事需要慢慢做。比如认真做一次剧集推荐，比如把一集剧的解析写到有细节，比如在用户反馈里找到真正需要优化的地方。贝贝33影院会继续深耕这一垂直领域，在清晰度、内容品质与社区氛围上保持投入，让“电视剧免费在线看”这件事回归到最朴素的体验本身。</p>
+            <div class="highlight">官方网站承诺：所有官方发布剧集均为正版高清资源，页面标注口碑与更新状态，用户可放心追剧、收藏与分享。</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 作者矩阵 -->
+  <section class="block" id="authors">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">CREATORS · 创作者矩阵</span>
+          <h2>贝贝33影院的创作者与企业伙伴</h2>
+        </div>
+        <p>他们来自剧集制作、纪实影像、生活纪录与城市观察等不同领域，共同构成了贝贝33影院多元的内容生态。</p>
+      </div>
+      <div class="author-grid">
+        <article class="author-card">
+          <div class="ava" style="background:linear-gradient(135deg,#f97316,#b45309)">陆</div>
+          <div>
+            <h3>陆知远 <span class="v">官方认证</span></h3>
+            <div class="field">剧情长剧 · 导演 / 编剧</div>
+            <p>贝贝33影院签约创作者，擅长克制的家庭叙事与空间调度。执导《长风渡口》《旧钟楼》等剧集，作品多次入选平台年度精品内容。个人风格偏好在固定机位中呈现人物情绪的自然流动。</p>
+            <div class="nums"><span><b>28</b>作品</span><span><b>46.2万</b>粉丝</span><span><b>9.3</b>口碑</span></div>
+          </div>
+        </article>
+        <article class="author-card">
+          <div class="ava" style="background:linear-gradient(135deg,#0e7490,#155e75)">沈</div>
+          <div>
+            <h3>沈漫 <span class="v">官方认证</span></h3>
+            <div class="field">旅行 · 纪实剧集</div>
+            <p>旅拍摄影师出身，长期记录高原与海岸线附近的生活。为贝贝33影院制作《山海来信》系列，坚持使用自然光拍摄，擅长在移动镜头中保留环境的呼吸感。相信真实是最有力量的表达。</p>
+            <div class="nums"><span><b>21</b>作品</span><span><b>33.8万</b>粉丝</span><span><b>9.1</b>口碑</span></div>
+          </div>
+        </article>
+        <article class="author-card">
+          <div class="ava" style="background:linear-gradient(135deg,#b45309,#92400e)">顾</div>
+          <div>
+            <h3>顾小满 <span class="v">原创作者</span></h3>
+            <div class="field">美食 · 生活纪录</div>
+            <p>专注厨房与家庭题材的内容创作者，擅长把日常烹饪拍得温暖而克制。《灶间四季》系列上线后在社区引发大量讨论，许多用户留言说“看完想回家吃饭”。持续更新中，保持每周一集的节奏。</p>
+            <div class="nums"><span><b>34</b>作品</span><span><b>27.5万</b>粉丝</span><span><b>9.0</b>口碑</span></div>
+          </div>
+        </article>
+        <article class="author-card">
+          <div class="ava" style="background:linear-gradient(135deg,#3f6212,#4d7c0f)">程</div>
+          <div>
+            <h3>程野 <span class="v">官方认证</span></h3>
+            <div class="field">职场 · 纪实影像</div>
+            <p>前新闻摄影记者，转做纪录片与纪实剧集。关注城市中的普通劳动者与夜间工作者，作品风格冷静、镜头耐心。为贝贝33影院制作《深夜检修站》等纪实内容，兼顾行业观察与社会责任表达。</p>
+            <div class="nums"><span><b>19</b>作品</span><span><b>24.1万</b>粉丝</span><span><b>8.9</b>口碑</span></div>
+          </div>
+        </article>
+        <article class="author-card">
+          <div class="ava" style="background:linear-gradient(135deg,#7c3aed,#5b21b6)">林</div>
+          <div>
+            <h3>林一川 <span class="v">原创作者</span></h3>
+            <div class="field">文化 · 慢综艺</div>
+            <p>读书类内容创作者，主持《海边图书馆》系列。擅长在缓慢的对话中挖掘阅读与生活的联系，节目画面安静、节奏舒缓。希望通过节目陪伴观众在快节奏生活中留出一点阅读时间。</p>
+            <div class="nums"><span><b>16</b>作品</span><span><b>19.7万</b>粉丝</span><span><b>8.8</b>口碑</span></div>
+          </div>
+        </article>
+        <article class="author-card">
+          <div class="ava" style="background:linear-gradient(135deg,#0e7490,#0891b2)">苏</div>
+          <div>
+            <h3>苏野 <span class="v">原创作者</span></h3>
+            <div class="field">城市探索 · 短纪录</div>
+            <p>城市观察者，用镜头记录老街、夜市与正在变化的城市空间。《城市漫游者》系列以 24 小时为结构单位，捕捉城市真实的日常节奏。持续为贝贝33影院供稿，参与城市影像征集企划。</p>
+            <div class="nums"><span><b>23</b>作品</span><span><b>15.3万</b>粉丝</span><span><b>8.7</b>口碑</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据榜单 -->
+  <section class="block dark" id="rank">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">RANKING · 数据榜单</span>
+          <h2>贝贝33影院热度榜与口碑榜</h2>
+        </div>
+        <p>榜单基于观看时长、收藏与用户评价综合计算，每周一更新，作为官方精品内容推荐的重要参考。</p>
+      </div>
+      <div class="rank-wrap">
+        <ol class="rank-list">
+          <li class="rank-item"><span class="no">01</span><div><h3>长风渡口 · 第 01 集</h3><span>剧情长剧 · 52.4万次观看</span></div><span class="score">9.4</span></li>
+          <li class="rank-item"><span class="no">02</span><div><h3>山海来信 · 第 03 集</h3><span>公路剧集 · 41.7万次观看</span></div><span class="score">9.1</span></li>
+          <li class="rank-item"><span class="no">03</span><div><h3>灶间四季 · 第 02 集</h3><span>生活剧集 · 33.9万次观看</span></div><span class="score">9.0</span></li>
+          <li class="rank-item"><span class="no">04</span><div><h3>深夜检修站 · 第 01 集</h3><span>纪实剧集 · 28.5万次观看</span></div><span class="score">8.9</span></li>
+          <li class="rank-item"><span class="no">05</span><div><h3>海边图书馆 · 第 04 集</h3><span>慢综艺 · 21.3万次观看</span></div><span class="score">8.8</span></li>
+          <li class="rank-item"><span class="no">06</span><div><h3>城市漫游者 · 第 07 集</h3><span>城市探索 · 18.6万次观看</span></div><span class="score">8.7</span></li>
+        </ol>
+        <div class="rank-side">
+          <h3>口碑维度分布</h3>
+          <div class="bar"><span><em>剧情叙事</em><em>96%</em></span><div class="track"><div class="fill" style="width:96%"></div></div></div>
+          <div class="bar"><span><em>画面质感</em><em>93%</em></span><div class="track"><div class="fill" style="width:93%"></div></div></div>
+          <div class="bar"><span><em>创作者表现</em><em>91%</em></span><div class="track"><div class="fill" style="width:91%"></div></div></div>
+          <div class="bar"><span><em>社区氛围</em><em>88%</em></span><div class="track"><div class="fill" style="width:88%"></div></div></div>
+          <p style="margin-top:16px;font-size:12.5px">数据来自贝贝33影院官方网站用户评价与互动行为统计，仅用于内容推荐参考。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 用户评价 -->
+  <section class="block tint" id="comments">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">VOICES · 用户评价</span>
+          <h2>来自社区的真实评价</h2>
+        </div>
+        <p>每一条评价都来自贝贝33影院官方网站的真实用户，我们保留原始语气与细节，作为持续优化内容与服务的依据。</p>
+      </div>
+      <div class="comment-grid">
+        <div class="cmt">
+          <div class="top"><span class="avatar-dot" style="background:#f97316">阿</span><b>阿榆</b><span class="time">12 月 1 日</span></div>
+          <p>《长风渡口》的镜头真的很稳，开篇十分钟一句台词都没有，但我居然完全没出戏。看完第一集就顺手把解析专题也看完了。</p>
+          <div class="foot"><button class="like-btn">♥ 128</button><button>回复</button></div>
+        </div>
+        <div class="cmt">
+          <div class="top"><span class="avatar-dot" style="background:#0e7490">木</span><b>木木在看剧</b><span class="time">11 月 30 日</span></div>
+          <p>画质是真的清楚，1080P 看起来没有糊，加载速度也可以。难得的是剧集条目整理得很整齐，一集一集往下点很顺手。</p>
+          <div class="foot"><button class="like-btn">♥ 96</button><button>回复</button></div>
+        </div>
+        <div class="cmt">
+          <div class="top"><span class="avatar-dot" style="background:#3f6212">林</span><b>林间小径</b><span class="time">11 月 29 日</span></div>
+          <p>《灶间四季》真的太治愈了，看完立刻去厨房煮了碗面。希望官方能多出这类生活纪录剧集，节奏慢一点反而更舒服。</p>
+          <div class="foot"><button class="like-btn">♥ 214</button><button>回复</button></div>
+        </div>
+        <div class="cmt">
+          <div class="top"><span class="avatar-dot" style="background:#7c3aed">周</span><b>周末放映室</b><span class="time">11 月 28 日</span></div>
+          <p>比较意外的是创作者页面做得挺完整，能看到作者的其他作品和简介。以前看剧很少会去关注是谁拍的，现在会主动去看。</p>
+          <div class="foot"><button class="like-btn">♥ 73</button><button>回复</button></div>
+        </div>
+        <div class="cmt">
+          <div class="top"><span class="avatar-dot" style="background:#b45309">小</span><b>小满的邻居</b><span class="time">11 月 27 日</span></div>
+          <p>评论区氛围不错，没有莫名其妙的争吵。提个小建议，希望单集页面能加一个“上一集/下一集”的快捷切换按钮。</p>
+          <div class="foot"><button class="like-btn">♥ 58</button><button>回复</button></div>
+        </div>
+        <div class="cmt">
+          <div class="top"><span class="avatar-dot" style="background:#0891b2">陈</span><b>陈皮不加糖</b><span class="time">11 月 26 日</span></div>
+          <p>投稿入口很清晰，按流程提交了短片，三天就收到编辑的邮件回复，虽然没入选但给的意见很具体，这点值得肯定。</p>
+          <div class="foot"><button class="like-btn">♥ 45</button><button>回复</button></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 企业动态 + 合作品牌 -->
+  <section class="block" id="news">
+    <div class="wrap">
+      <div class="grid" style="grid-template-columns:minmax(0,1fr) minmax(0,.8fr);align-items:start" id="newsGrid">
+        <div>
+          <div class="sec-head" style="margin-bottom:16px">
+            <div>
+              <span class="eyebrow">UPDATES · 企业动态</span>
+              <h2>官方发布与内容更新</h2>
+            </div>
+          </div>
+          <div class="news-list">
+            <div class="news-item">
+              <time>2026.12.01</time>
+              <div><h3>《长风渡口》第 12-16 集高清正版上线</h3><p>同步开启逐集解析专题，创作者陆知远将在本周五参与社区问答。</p></div>
+            </div>
+            <div class="news-item">
+              <time>2026.11.28</time>
+              <div><h3>「城市摄像笔记」公开征集进入倒计时</h3><p>投稿截止时间为 12 月 20 日，入选作品将在官方网站首页展映。</p></div>
+            </div>
+            <div class="news-item">
+              <time>2026.11.24</time>
+              <div><h3>贝贝33影院完成播放器清晰度策略升级</h3><p>优化弱网环境下的自动码率选择，提升剧集观看稳定性。</p></div>
+            </div>
+            <div class="news-item">
+              <time>2026.11.19</time>
+              <div><h3>「原创者说」第三期访谈上线</h3><p>对话创作者沈漫，聊一聊在旅途中拍摄剧集的真实体验。</p></div>
+            </div>
+          </div>
+        </div>
+        <div>
+          <div class="sec-head" style="margin-bottom:16px">
+            <div>
+              <span class="eyebrow">PARTNERS · 合作品牌</span>
+              <h2>内容合作伙伴</h2>
+            </div>
+          </div>
+          <div class="partner-row">
+            <div class="partner"><b>长风制作</b><span>剧集联合出品</span></div>
+            <div class="partner"><b>山海影像</b><span>纪实内容合作</span></div>
+            <div class="partner"><b>灶间工作室</b><span>生活内容共创</span></div>
+            <div class="partner"><b>城市观察社</b><span>影像征集支持</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ + 投稿 CTA -->
+  <section class="block tint" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">HELP · 帮助中心</span>
+          <h2>关于贝贝33影院的常见问题</h2>
+        </div>
+        <p>以下问题来自用户与创作者的常见咨询，如未解决可前往联系与投稿入口进一步沟通。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>贝贝33影院的电视剧是免费在线看的吗？</summary>
+          <p>是的。贝贝33影院官方网站提供的官方发布剧集支持免费在线观看，页面会标注清晰度与更新状态。我们坚持正版与高清，观看过程中不设置强制付费节点。</p>
+        </details>
+        <details>
+          <summary>剧集更新频率是怎样的？</summary>
+          <p>官方发布的连载剧集通常在每日 10:00 更新，具体以剧集页面的更新日历为准。专题与解析内容一般随剧集同步上线，部分深度内容会延后一至两天。</p>
+        </details>
+        <details>
+          <summary>如何成为贝贝33影院的签约创作者？</summary>
+          <p>可以通过页面中的“创作者投稿”入口提交作品信息与创作方向，编辑部会在三至五个工作日内回复。我们更关注内容完成度与表达的真实性，不设粉丝量门槛。</p>
+        </details>
+        <details>
+          <summary>观看时遇到卡顿或画质不清晰怎么办？</summary>
+          <p>建议先检查网络环境，播放器会根据网络状况自动调整码率。若问题持续，可在用户评价区留言反馈，或通过联系入口提交具体的剧集与时间点信息。</p>
+        </details>
+        <details>
+          <summary>平台上的剧评和解析是官方出品吗？</summary>
+          <p>解析类内容由贝贝33影院官方网站内容研究组与签约创作者共同产出，均在对应剧集页标注来源。用户也可以在社区发布自己的观后感与讨论。</p>
+        </details>
+        <details>
+          <summary>支持在手机端观看剧集吗？</summary>
+          <p>支持。官方网站采用响应式设计，手机端同样可以浏览剧集、查看解析与参与评论，页面会自动适配屏幕尺寸。</p>
+        </details>
+      </div>
+
+      <div class="cta" id="contact" style="margin-top:44px">
+        <div>
+          <span class="eyebrow" style="color:#fbbf24">JOIN US</span>
+          <h2>把你的影像带到贝贝33影院官方网站</h2>
+          <p>无论你是剧集创作者、纪实导演还是城市观察者，我们都欢迎你把作品上传到平台。官方提供投稿指导、创作扶持与展示位，与你一起持续运营，一起成长。</p>
+        </div>
+        <div class="btns">
+          <button class="btn btn-primary" data-modal="submitModal" type="button">立即投稿报名</button>
+          <button class="btn btn-ghost" id="copyLinkBtn" type="button">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand"><span class="mark" aria-hidden="true">贝</span><b>贝贝33影院</b></div>
+        <p style="color:#94a3b8;font-size:13px;max-width:320px">贝贝33影院官方网站，专注电视剧免费在线看与原创高清视频内容。我们坚持正版、高清与专业，以用户至上的态度持续运营，打造值得信赖的视频品牌与内容社区。</p>
+      </div>
+      <div>
+        <h4>内容导航</h4>
+        <ul>
+          <li><a href="#focus">焦点推荐</a></li>
+          <li><a href="#videos">热播剧集</a></li>
+          <li><a href="#topics">专题企划</a></li>
+          <li><a href="#rank">口碑榜单</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于平台</h4>
+        <ul>
+          <li><a href="#authors">创作者矩阵</a></li>
+          <li><a href="#news">企业动态</a></li>
+          <li><a href="#faq">帮助中心</a></li>
+          <li><a href="#contact">投稿合作</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>官方说明</h4>
+        <ul>
+          <li>版权与内容声明</li>
+          <li>用户隐私保护</li>
+          <li>社区规范</li>
+          <li>联系我们：service@beibei33.example</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2020-2026 贝贝33影院官方网站 · 版权所有 · 持续运营中</span>
+      <span>备案号：京ICP备 2026000000 号-1</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <button class="close" data-close aria-label="关闭">✕</button>
+    <h3 id="submitTitle">创作者投稿 / 报名</h3>
+    <p class="sub">填写以下信息，贝贝33影院官方编辑部将在三至五个工作日内回复。</p>
+    <label for="subName">创作者昵称</label>
+    <input id="subName" type="text" placeholder="例如：陆知远">
+    <label for="subType">作品类型</label>
+    <select id="subType">
+      <option>剧情长剧</option>
+      <option>纪实剧集</option>
+      <option>生活纪录</option>
+      <option>城市探索</option>
+      <option>慢综艺 / 访谈</option>
+    </select>
+    <label for="subNote">作品简介</label>
+    <textarea id="subNote" placeholder="简单描述作品主题、时长与创作背景"></textarea>
+    <div class="mbtns">
+      <button class="btn btn-line" data-close type="button">取消</button>
+      <button class="btn btn-primary" id="submitConfirm" type="button">提交投稿</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal-mask" id="shareModal" role="dialog" aria-modal="true" aria-labelledby="shareTitle">
+  <div class="modal">
+    <button class="close" data-close aria-label="关闭">✕</button>
+    <h3 id="shareTitle">分享这条内容</h3>
+    <p class="sub">把贝贝33影院的高清剧集分享给朋友，一起讨论剧集细节。</p>
+    <div style="display:grid;gap:10px">
+      <button class="btn btn-line" data-share="wechat" type="button">分享到微信</button>
+      <button class="btn btn-line" data-share="weibo" type="button">分享到微博</button>
+      <button class="btn btn-line" data-share="qq" type="button">分享到 QQ</button>
+      <button class="btn btn-line" id="copyInModal" type="button">复制页面链接</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('nav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.textContent = open ? '✕' : '☰';
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent = '☰';
+    });
+  });
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2400);
+  }
+
+  /* ---------- 搜索反馈 ---------- */
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var feedback = document.getElementById('searchFeedback');
+  function doSearch(){
+    var q = searchInput.value.trim();
+    if(!q){
+      feedback.style.display = 'block';
+      feedback.textContent = '请输入剧集、创作者或专题关键词后再搜索。';
+      return;
+    }
+    var cards = document.querySelectorAll('#videoGrid .vcard');
+    var hit = 0;
+    cards.forEach(function(card){
+      var text = card.textContent;
+      if(text.indexOf(q) > -1){ card.style.display = ''; hit++; }
+      else { card.style.display = 'none'; }
+    });
+    feedback.style.display = 'block';
+    if(hit > 0){
+      feedback.textContent = '已为你筛选出 ' + hit + ' 条与「' + q + '」相关的内容。';
+      toast('筛选完成：' + hit + ' 条结果');
+    } else {
+      feedback.textContent = '暂未找到与「' + q + '」匹配的剧集，可尝试「长风」「城市」「书信」等关键词。';
+      toast('暂无匹配结果');
+    }
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value.trim() === ''){
+      document.querySelectorAll('#videoGrid .vcard').forEach(function(c){ c.style.display=''; });
+      feedback.style.display = 'none';
+    }
+  });
+
+  /* ---------- 点赞 / 收藏 ---------- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      var raw = btn.textContent.replace(/[^\d]/g,'');
+      var num = raw ? parseInt(raw,10) : 0;
+      if(btn.closest('.vcard')){
+        btn.textContent = on ? '♥ 已赞 ' + (num+1) : '♥ 点赞';
+      } else {
+        btn.textContent = on ? '♥ ' + (num+1) : '♥ ' + num;
+      }
+      toast(on ? '已点赞，感谢你的支持' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      toast(on ? '已收藏到你的片单' : '已取消收藏');
+    });
+  });
+
+  /* ---------- 分享弹窗 ---------- */
+  var shareModal = document.getElementById('shareModal');
+  document.querySelectorAll('.share-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){ openModal(shareModal); });
+  });
+  document.querySelectorAll('[data-share]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var name = btn.getAttribute('data-share');
+      var label = name === 'wechat' ? '微信' : (name === 'weibo' ? '微博' : 'QQ');
+      closeModal(shareModal);
+      toast('已生成' + label + '分享提示');
+    });
+  });
+
+  /* ---------- 弹窗通用 ---------- */
+  var masks = document.querySelectorAll('.modal-mask');
+  function openModal(m){ m.classList.add('show'); document.body.style.overflow='hidden'; }
+  function closeModal(m){ m.classList.remove('show'); document.body.style.overflow=''; }
+  document.querySelectorAll('[data-modal]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var m = document.getElementById(btn.getAttribute('data-modal'));
+      if(m) openModal(m);
+    });
+  });
+  document.querySelectorAll('[data-close]').forEach(function(btn){
+    btn.addEventListener('click', function(){ closeModal(btn.closest('.modal-mask')); });
+  });
+  masks.forEach(function(m){
+    m.addEventListener('click', function(e){ if(e.target === m) closeModal(m); });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){ masks.forEach(closeModal); }
+  });
+
+  /* ---------- 投稿确认 ---------- */
+  var submitConfirm = document.getElementById('submitConfirm');
+  submitConfirm.addEventListener('click', function(){
+    var name = document.getElementById('subName').value.trim();
+    if(!name){ toast('请填写创作者昵称'); return; }
+    closeModal(document.getElementById('submitModal'));
+    toast('投稿已提交，官方编辑部将尽快联系你');
+    document.getElementById('subName').value = '';
+    document.getElementById('subNote').value = '';
+  });
+
+  /* ---------- 复制链接 ---------- */
+  function copyLink(){
+    var url = window.location.href.split('#')[0];
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast('页面链接已复制'); }, function(){ toast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      toast('当前浏览器不支持自动复制');
+    }
+  }
+  var copyBtn = document.getElementById('copyLinkBtn');
+  if(copyBtn) copyBtn.addEventListener('click', copyLink);
+  var copyInModal = document.getElementById('copyInModal');
+  if(copyInModal) copyInModal.addEventListener('click', function(){ closeModal(shareModal); copyLink(); });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){ window.scrollTo({top:0, behavior:'smooth'}); });
+
+  /* ---------- 数字滚动（首屏） ---------- */
+  function animateCount(el){
+    var target = parseInt(el.getAttribute('data-count'), 10);
+    if(isNaN(target)) return;
+    var start = 0;
+    var dur = 900;
+    var t0 = null;
+    function step(ts){
+      if(!t0) t0 = ts;
+      var p = Math.min((ts - t0) / dur, 1);
+      var val = Math.floor(start + (target - start) * p);
+      if(target >= 1000){
+        el.textContent = val.toLocaleString('en-US') + '+';
+      } else if(target >= 100){
+        el.textContent = val + '%';
+      } else {
+        el.textContent = val + '+';
+      }
+      if(p < 1) requestAnimationFrame(step);
+      else {
+        el.textContent = target >= 1000 ? target.toLocaleString('en-US') + '+' : (target >= 100 ? target + '%' : target + '+');
+      }
+    }
+    requestAnimationFrame(step);
+  }
+  var counted = false;
+  var statEls = document.querySelectorAll('.hstat b[data-count]');
+  if('IntersectionObserver' in window && statEls.length){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting && !counted){
+          counted = true;
+          statEls.forEach(animateCount);
+          io.disconnect();
+        }
+      });
+    }, {threshold:0.4});
+    io.observe(statEls[0]);
+  } else {
+    statEls.forEach(function(el){ counted = true; });
+  }
+})();
+</script>
+</body>
+  </html>
